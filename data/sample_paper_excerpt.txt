@@ -1,0 +1,25 @@
+[SYNTHETIC SAMPLE DATA - for testing the pipeline only, not a real paper]
+
+Title: Improving Short-Text Classification with Synthetic Data Augmentation
+
+Abstract: We propose a lightweight data augmentation technique for short-text
+classification and show that it improves accuracy on three benchmark datasets.
+Our method generates paraphrased training examples using back-translation and
+random word substitution, then fine-tunes a standard transformer classifier on
+the augmented set.
+
+Method: We use a pretrained BERT-base model as our classifier. We evaluate on
+three publicly available short-text datasets. Augmented examples are generated
+via back-translation (English to French to English) and synonym replacement
+using WordNet. We train each model for 5 epochs with early stopping.
+
+Results: We show that our augmentation approach outperforms all baseline
+methods, achieving state of the art accuracy on two of the three datasets.
+Accuracy improved from 84.2% to 87.6% on Dataset A, and from 79.1% to 81.4%
+on Dataset B. Results were not statistically significant on Dataset C.
+
+Limitations: Our experiments were run on a small sample of three datasets, all
+in English, so generalization to other languages and larger datasets is
+unclear. We did not compare against more recent augmentation methods published
+in the last year. Future work should evaluate this approach on multilingual
+and low-resource settings.

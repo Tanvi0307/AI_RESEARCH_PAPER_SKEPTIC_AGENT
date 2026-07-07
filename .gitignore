@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.db
+.env
+
+# Node
+**/node_modules/
+**/dist/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
