@@ -196,9 +196,4 @@ ai_research_paper_skeptic_agent/
 └── README.md
 ```
 
-## 10. Team
 
-Tanvi B - 143
-Gurlene Kaur - 182
-PraveenHari - 132
-Gaurav Shinde - 174
